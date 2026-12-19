@@ -24,9 +24,9 @@
 Name:    %{?scl_prefix}%{extension_type}-%{upstream_name}
 Vendor:  cPanel, Inc.
 Summary: Loader for SourceGuardian-encoded PHP files
-Version: 17.0.0
+Version: 17.1.1
 # Doing release_prefix this way for Release allows for OBS-proof versioning, See EA-4592 for more details
-%define release_prefix 2
+%define release_prefix 1
 Release: %{release_prefix}%{?dist}.cpanel
 License: Redistributable
 Group:   Development/Languages
@@ -84,6 +84,9 @@ EOF
 %{php_extdir}/ixed.%{php_version}.lin
 
 %changelog
+* Sat Dec 19 2026 EA4 Update Bot <cory.mcintire@webpros.com> - 17.1.1-1
+- EA-13715: Update ea-scl-sourceguardian from v17.0.0 to v17.1.1
+
 * Thu Dec 03 2026 Cory McIntire <cory.mcintire@webpros.com> - 17.0.0-2
 - EA-13682: Add PHP 8.5 to ea-scl-sourceguardian
 
